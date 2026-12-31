@@ -1,10 +1,6 @@
 name: e2e
 
-on:
-  schedule:
-    # run e2e test every 4 hours
-    - cron: 0 */4 * * *
-  workflow_dispatch:
+on: workflow_dispatch
 jobs:
   build:
     name: Test
