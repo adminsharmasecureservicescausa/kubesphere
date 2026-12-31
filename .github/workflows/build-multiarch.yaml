@@ -1,17 +1,6 @@
 name: BuildContainerImage
 
-on:
-  push:
-    branches:
-      - 'master'
-      - 'release-*'
-    tags:
-      - 'v*'
-  pull_request:
-    branches:
-      - 'master'
-      - 'release-*'
-
+on: workflow_dispatch
 jobs:
   build:
     name: Build
